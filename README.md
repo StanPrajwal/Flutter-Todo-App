@@ -1,16 +1,37 @@
-# todo_app
+# Flutter Todo App
 
-A new Flutter project.
+A cross-platform todo app built with Flutter and Dart. You can add, edit, complete and delete tasks. The code is split into a model, a screen and reusable widgets.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Add tasks from a text field
+- Mark tasks complete or incomplete
+- Edit a task in a dialog (`EditTodoDialog`)
+- Delete a task with a confirmation widget
+- `ListView.builder` for rendering the list
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter · Dart 3.7 · Material
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Runs on Android, iOS, web, Windows, macOS and Linux.
+
+## Project structure
+
+```
+lib/
+├── main.dart
+├── models/todo_model.dart      # Todo { task, isCompleted }
+├── screens/todo_screen.dart    # state + list
+└── widgets/
+    ├── todo_item.dart
+    ├── edit_todo.dart
+    └── delete_todo.dart
+```
+
+## Run locally
+
+```bash
+flutter pub get
+flutter run            # pick a connected device or emulator
+```
